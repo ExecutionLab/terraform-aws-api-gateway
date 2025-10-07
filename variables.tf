@@ -128,6 +128,12 @@ variable "iam_tags_enabled" {
   default     = true
 }
 
+variable "iam_role_enabled" {
+  type        = bool
+  description = "Whether to create an IAM role which is able to write logs to the CloudWatch Logs log group"
+  default     = true
+}
+
 variable "permissions_boundary" {
   type        = string
   default     = ""
